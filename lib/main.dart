@@ -36,7 +36,7 @@ class MyApp extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(
           title: ListTile(
-            title: Text("Hello!"),
+            title: Text("Halo!!!!!"),
             subtitle: Text("Ferdinand Felix"),
             leading: CircleAvatar(backgroundColor: AppColors.primary),
             trailing: Icon(Icons.notifications),
